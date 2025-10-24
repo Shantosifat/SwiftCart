@@ -21,4 +21,4 @@ const LatestProducts = () => {
     )
 }
 
-export default LatestProducts
+export default LatestProducts;
